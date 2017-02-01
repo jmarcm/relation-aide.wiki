@@ -1,0 +1,1 @@
+[Eliminer les espaces superflus](https://github.com/jmarcm/relation-aide/wiki/Eliminer-les-%C3%A9l%C3%A9ments-superflus)
