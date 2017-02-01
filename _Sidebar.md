@@ -1,1 +1,2 @@
-[Eliminer les espaces superflus](https://github.com/jmarcm/relation-aide/wiki/Eliminer-les-%C3%A9l%C3%A9ments-superflus)
+* [Eliminer les espaces superflus](https://github.com/jmarcm/relation-aide/wiki/Eliminer-les-%C3%A9l%C3%A9ments-superflus)
+* [Vérifier le marquage du texte](https://github.com/jmarcm/relation-aide/wiki/V%C3%A9rifier-le-marquage-du-texte)
