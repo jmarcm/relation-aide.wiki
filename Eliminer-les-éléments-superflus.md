@@ -3,6 +3,7 @@
 ## Avant suppression des sauts de ligne
 
 **Affichage en mode visuel**
+![](https://cloud.githubusercontent.com/assets/2714223/22511277/7f200c5c-e895-11e6-8eed-cfed9ce853ff.jpeg)
 ![Affiche originel](https://cloud.githubusercontent.com/assets/2714223/22511277/7f200c5c-e895-11e6-8eed-cfed9ce853ff.jpeg)
 
 ***
@@ -18,7 +19,7 @@ Remarquez les `&nbsp;`
 ## Après suppression des sauts de ligne
 
 **Affichage en mode visuel**
-![Affichage après suppression en mode visuel](https://cloud.githubusercontent.com/assets/2714223/22511849/487f250a-e897-11e6-9f13-1a6ba42b9831.jpeg)
+Exemple
 
 **Affichage en mode texte**
 ![Affichage après suppression en mode visuel](https://cloud.githubusercontent.com/assets/2714223/22511870/55ac0cac-e897-11e6-9343-95fd1e7244aa.jpeg)
